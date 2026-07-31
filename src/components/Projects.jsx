@@ -8,12 +8,12 @@ const Projects = () => {
     { title: "Chat Application", link: "https://chatapp-client-ruby.vercel.app/", tags: ["React", "Node.js", "MongoDB"], desc: "Real-time communication engine with responsive state management." },
     { title: "E-Commerce Store", link: "https://e-commerce-store-three-roan.vercel.app/", tags: ["React", "Redux Toolkit", "Tailwind"], desc: "Premium online storefront layout featuring robust automated cart metrics." },
     { title: "Netflix Clone", link: "https://netfilx-react-js.vercel.app/", tags: ["React.js", "Tailwind CSS", "TMDB API"], desc: "High fidelity interface clone with absolute video catalog queries." },
-    { title: "Redux Toolkit Project", link: "https://redux-toolkit-ivory.vercel.app/", tags: ["React", "Redux Toolkit"], desc: "Advanced state slice architecture showcase application." },
+    { title: "Simple Todolist", link: "https://redux-toolkit-ivory.vercel.app/", tags: ["React", "Redux Toolkit"], desc: "Advanced state slice architecture showcase application." },
     { title: "Product Website", link: "https://product-reactjs-one.vercel.app/", tags: ["React.js", "Tailwind"], desc: "Fully responsive interactive production catalog optimized for marketing display." },
     { title: "React Forms Project", link: "https://reactjs-forms-omega.vercel.app/", tags: ["React", "Form Handling"], desc: "Advanced client side validations mapping absolute schema layouts." },
     { title: "Advanced Todo App", link: "https://todolist-eight-chi-56.vercel.app/", tags: ["React", "Local Storage"], desc: "Optimized state scheduler managing persistent item nodes." },
-    { title: "Todo List Application", link: "https://todolist-e6zn.vercel.app/", tags: ["JavaScript", "HTML", "CSS"], desc: "Clean layout workflow task scheduling framework application." },
-    { title: "Todo React Application", link: "https://todo-react-js-vert.vercel.app/", tags: ["React", "Hooks"], desc: "Streamlined component lifecycles state orchestration project." }
+    { title: "TinyURL Frontent", link: "https://todolist-e6zn.vercel.app/", tags: ["JavaScript", "HTML", "CSS"], desc: "Clean layout workflow task scheduling framework application." },
+    { title: "Calculator,counter", link: "https://todo-react-js-vert.vercel.app/", tags: ["React", "Hooks"], desc: "Streamlined component lifecycles state orchestration project." }
   ];
 
   return (

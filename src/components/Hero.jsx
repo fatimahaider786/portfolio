@@ -5,8 +5,8 @@ import { FaReact, FaJsSquare, FaNodeJs } from 'react-icons/fa';
 import { SiMongodb } from 'react-icons/si';
 import { HiCpuChip } from 'react-icons/hi2';
 
-
-import myProfilePic from '../assets/my-img.jpeg'; 
+// Modern Portfolio Image
+import myProfilePic from '../assets/portfolio.jpg'; 
 
 const Hero = () => {
   return (
@@ -14,7 +14,7 @@ const Hero = () => {
       {/* Futuristic Background Gradients */}
       <div className="absolute inset-0 z-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-blue-900/20 via-slate-950 to-slate-950"></div>
       
-      {/* Floating Technology Icons with Framer Motion Animations */}
+      {/* Floating Technology Icons */}
       <motion.div animate={{ y: [0, -15, 0] }} transition={{ repeat: Infinity, duration: 4 }} className="absolute top-1/4 left-10 text-blue-500/30 hidden lg:block"><FaReact size={50} /></motion.div>
       <motion.div animate={{ y: [0, 20, 0] }} transition={{ repeat: Infinity, duration: 5 }} className="absolute bottom-1/4 left-20 text-yellow-500/20 hidden lg:block"><FaJsSquare size={45} /></motion.div>
       <motion.div animate={{ y: [0, -25, 0] }} transition={{ repeat: Infinity, duration: 6 }} className="absolute top-1/3 right-1/3 text-green-500/20 hidden lg:block"><FaNodeJs size={55} /></motion.div>
@@ -54,7 +54,7 @@ const Hero = () => {
             My goal is to become a highly skilled software developer, continuously learn modern technologies, and build impactful applications that solve real-world problems.
           </p>
           
-          {/* Action Buttons Section */}
+          {/* Action Buttons Section (Download Resume Removed) */}
           <div className="flex flex-wrap gap-4">
             <a href="#projects" className="px-6 py-3 rounded-full font-semibold bg-gradient-to-r from-blue-600 to-cyan-500 text-white hover:shadow-lg hover:shadow-cyan-500/30 transition-all transform hover:-translate-y-0.5">
               View Projects
@@ -62,19 +62,10 @@ const Hero = () => {
             <a href="#contact" className="px-6 py-3 rounded-full font-semibold border border-slate-700 text-slate-300 hover:bg-slate-800/50 hover:border-slate-500 transition-all">
               Contact Me
             </a>
-            
-            {/* REAL DOWNLOAD RESUME ANCHOR TAG */}
-            <a 
-              href="/resume.pdf" // Points directly to public/resume.pdf
-              download="Fatima_Haider_Resume.pdf" // Renames the file when downloaded
-              className="px-6 py-3 rounded-full font-semibold bg-slate-800/80 hover:bg-slate-700 text-cyan-400 border border-cyan-500/30 transition-all text-center cursor-pointer"
-            >
-              Download Resume
-            </a>
           </div>
         </motion.div>
 
-        {/* Right Content Area (Image Circle) */}
+        {/* Right Content Area (Image Display) */}
         <motion.div 
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -85,21 +76,13 @@ const Hero = () => {
             <div className="w-full h-full bg-slate-950 rounded-full flex items-center justify-center overflow-hidden relative">
               <div className="absolute inset-0 bg-gradient-to-b from-transparent to-cyan-500/10 z-10 pointer-events-none"></div>
               
-              {/* Real Profile Image Display instead of text */}
+              {/* Profile Image */}
               <img 
                 src={myProfilePic} 
                 alt="Fatima Haider" 
                 className="w-full h-full object-cover z-0"
-                onError={(e) => {
-                  // Agar image path galat ho toh fallback text dikhane ke liye
-                  e.target.style.display = 'none';
-                  e.target.nextSibling.style.display = 'block';
-                }}
               />
 
-              {/* Fallback Text (Sirf tab dikhega agar image load na ho sake) */}
-              <span className="hidden text-5xl font-black tracking-widest text-slate-700 absolute">FH</span>
-              
               <div className="absolute text-slate-300 text-sm bottom-4 z-20 font-mono bg-slate-950/80 px-3 py-1 rounded-full border border-slate-800">
                 Full-Stack Dev
               </div>
