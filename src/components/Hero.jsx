@@ -6,7 +6,7 @@ import { SiMongodb } from 'react-icons/si';
 import { HiCpuChip } from 'react-icons/hi2';
 
 // Modern Portfolio Image
-import myProfilePic from '../assets/portfolio.jpg'; 
+import myProfilePic from '../assets/coding girl.jpeg'; 
 
 const Hero = () => {
   return (

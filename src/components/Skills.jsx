@@ -4,31 +4,34 @@ import { motion } from 'framer-motion';
 const Skills = () => {
   const skillCategories = [
     {
-      category: "Frontend",
+      category: "Frontend Development",
       skills: [
         { name: "React.js", level: 90 },
         { name: "JavaScript", level: 85 },
         { name: "Redux Toolkit", level: 80 },
         { name: "Tailwind CSS", level: 90 },
-        { name: "HTML & CSS", level: 95 },
+        { name: "HTML5 & CSS3", level: 95 },
         { name: "Bootstrap", level: 85 }
       ]
     },
     {
-      category: "Backend & Database",
+      category: "Backend & Full-Stack",
       skills: [
         { name: "Node.js", level: 75 },
         { name: "Express.js", level: 78 },
-        { name: "MongoDB", level: 80 }
+        { name: "MongoDB", level: 80 },
+        { name: "REST APIs", level: 82 }
       ]
     },
     {
-      category: "Tools & AI Fundamentals",
+      category: "AI, Data Science & Automation",
       skills: [
-        { name: "Git & GitHub", level: 88 },
-        { name: "VS Code", level: 92 },
-        { name: "AI Prompt Engineering", level: 85 },
-        { name: "AI Fundamentals", level: 80 }
+        { name: "Python", level: 85 },
+        { name: "Data Science & Analytics", level: 80 },
+        { name: "Machine Learning & CNN", level: 78 },
+        { name: "Streamlit Apps", level: 88 },
+        { name: "n8n Automation", level: 85 },
+        { name: "Git, GitHub & Tools", level: 88 }
       ]
     }
   ];
